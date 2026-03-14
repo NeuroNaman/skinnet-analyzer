@@ -1,0 +1,101 @@
+node_modules/ 
+"backend/models/" 
+.env
+**/.env*
+**/.venv/
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+mlenv/
+backend/venv/
+ml/mlenv/
+
+# Python logs
+*.log
+logs/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# ML Models & Large Files
+# ==============================
+*.h5
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+models/
+
+# ==============================
+# Node / React
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build folders
+build/
+dist/
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Docker
+# ==============================
+*.tar
+docker-compose.override.yml
+
+# ==============================
+# Misc
+# ==============================
+*.sqlite3
+*.db
+# Python virtual environments
+nv/
+venv/
+mlenv/
+backend/nv/
+ml/mlenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
